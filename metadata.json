@@ -1,0 +1,6 @@
+{
+  "name": "IlmLab",
+  "description": "Virtual laboratoriya tajribalari katalogi: fizika, kimyo, biologiya va astronomiya bo'yicha tajribalarni qidirish, filtrlash va interaktiv sinab ko'rish.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
